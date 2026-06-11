@@ -172,6 +172,8 @@ $ chat_history_plus.js list --stats --limit 3
 - Claude Code 全版本
 - Codex 全版本
 - Node.js 14+
+<img width="1774" height="887" alt="589995399-cf0b5bc6-f5bf-4d9f-ac6a-c5e85cf09685" src="https://github.com/user-attachments/assets/0cf12119-49d6-4062-9454-4ed966a75633" />
+
 
 ## 许可
 
